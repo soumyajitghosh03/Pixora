@@ -1,0 +1,389 @@
+*{
+    border: 0;
+    padding: 0%;
+    margin: 0%;
+    background-color: #F5EE90;
+    font-family: "Roboto", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+    font-variation-settings:
+        "wdth" 100;
+}
+
+a{
+    text-decoration: none;
+}
+
+.heading {
+  font-size: 25px; /* your normal size */
+  font-weight: 700;
+  animation: grow 4s ease-in-out infinite;
+}
+
+@keyframes grow {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.05); /* subtle increase (5% larger) */
+  }
+}
+
+/* Navbar Section */
+
+.nav{
+    width: 100%;
+    height: 60px;
+    /* background-color: rgba(0, 0, 0, 0.363); */
+    /* border: 2px solid black; */
+    /* background: rgba(255, 255, 255, 0.6);
+    backdrop-filter: blur(8px); */
+    background-color: #F5EE90;
+    /* border-bottom: 1px solid rgba(0, 0, 0, 0.1); */
+    display: flex;
+    align-items: center;
+}
+
+.nav1{
+    width: 10%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.nav2{
+    width: 30%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+.nav3{
+    width: 60%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    /* border: 2px solid black; */
+}
+
+
+/* .cow{
+    height: 600px;
+    width: 100%;
+} */
+
+.hero{
+    width: 100%;
+    height: 600px;
+    /* border: 2px solid black; */
+}
+
+.carousel {
+  position: relative;
+  width: 100%;
+  height: 50vh; /* 50% of screen height */
+  overflow: hidden;
+}
+
+.carousel-track {
+  display: flex;
+  width: calc(100% * 10); /* 5 images repeated twice */
+  animation: scroll 30s linear infinite;
+}
+
+.carousel img {
+  width: 50vw; /* 50% of screen width */
+  height: 50vh;
+  object-fit: cover;
+  flex-shrink: 0;
+  border-radius: 20px;
+  margin-right: 10px;
+}
+
+@keyframes scroll {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-250vw); } /* moves 5 * 50vw */
+}
+
+/* Overlay Title */
+.carousel-title {
+  position: absolute;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: rgba(0, 0, 0, 0.4);
+  color: #fff;
+  padding: 10px 25px;
+  border-radius: 12px;
+  font-size: 1.2rem;
+  letter-spacing: 1px;
+  backdrop-filter: blur(2px);
+}
+
+.photo-collage {
+  background-color: #F5EE90;
+  padding: 60px 40px;
+}
+
+.collage-container {
+  column-count: 5;
+  column-gap: 15px;
+}
+
+.collage-container img {
+  width: 100%;
+  border-radius: 14px;
+  margin-bottom: 15px;
+  transition: transform 0.4s ease, box-shadow 0.3s ease, filter 0.3s ease;
+}
+
+.collage-container img:hover {
+  transform: scale(1.04);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+  filter: brightness(0.9);
+}
+
+/* Responsive layout */
+@media (max-width: 1200px) {
+  .collage-container {
+    column-count: 4;
+  }
+}
+
+@media (max-width: 992px) {
+  .collage-container {
+    column-count: 3;
+  }
+}
+
+@media (max-width: 768px) {
+  .collage-container {
+    column-count: 2;
+  }
+}
+
+@media (max-width: 480px) {
+  .collage-container {
+    column-count: 1;
+  }
+}
+
+
+/* Brand Collaboration Section */
+.brand-collaboration {
+  text-align: center;
+  padding: 80px 0;
+  /* background: #fafafa; */
+  background: transparent;
+}
+
+.brand-collaboration h2 {
+  font-size: 2.2rem;
+  font-weight: 700;
+  margin-bottom: 40px;
+  color: #333;
+  letter-spacing: 1px;
+}
+
+/* Slider Base */
+.brand-slider {
+  overflow: hidden;
+  position: relative;
+  width: 100%;
+}
+
+.slide-track {
+  display: flex;
+  width: calc(250px * 16); /* 8 logos * 2 sets */
+  animation: scroll 30s linear infinite;
+}
+
+.slide {
+  width: 250px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px;
+}
+
+.slide img {
+  width: 150px;
+  height: auto;
+  filter: grayscale(100%);
+  opacity: 0.8;
+  transition: all 0.3s ease;
+}
+
+.slide img:hover {
+  filter: grayscale(0%);
+  opacity: 1;
+  transform: scale(1.1);
+}
+
+/* Scrolling animation */
+@keyframes scroll {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(calc(-250px * 8)); }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .slide img {
+    width: 100px;
+  }
+}
+
+
+/* Thank You Section */
+.thank-you {
+  /* background: linear-gradient(135deg, #f5f5f5 0%, #fff 100%); */
+  text-align: center;
+  padding: 100px 20px;
+  border-top: 1px solid #eee;
+}
+
+.thank-container {
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.thank-you h2 {
+  font-size: 2.4rem;
+  font-weight: 700;
+  color: #333;
+  margin-bottom: 20px;
+  letter-spacing: 1px;
+}
+
+.thank-you p {
+  font-size: 1.1rem;
+  color: #555;
+  line-height: 1.8;
+}
+
+.thank-you .signature {
+  margin-top: 30px;
+  font-style: italic;
+  color: #777;
+  font-size: 1rem;
+}
+
+/* Optional subtle fade-in animation */
+.thank-you {
+  opacity: 0;
+  animation: fadeIn 2s ease forwards;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+
+.footer {
+  background-color: #F5EE90;
+  color: #1E1E1E;  /* dark contrast text */
+  padding: 60px 0 20px 0;
+  text-align: center;
+  font-family: 'Poppins', sans-serif;
+  border-top: 2px solid #d8cf6b; /* subtle tone border */
+}
+
+.footer-content h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.8rem;
+  margin-bottom: 10px;
+  color: #1E1E1E;
+}
+
+.footer-content p {
+  font-size: 1rem;
+  color: #2b2b2b;
+  margin-bottom: 25px;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+  line-height: 1.6;
+}
+
+.social-icons a {
+  color: #1E1E1E;
+  margin: 0 12px;
+  font-size: 1.3rem;
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.social-icons a:hover {
+  color: #000;
+  transform: scale(1.2);
+}
+
+.footer-bottom {
+  margin-top: 40px;
+  border-top: 1px solid rgba(0, 0, 0, 0.15);
+  padding-top: 15px;
+}
+
+.footer-bottom p {
+  color: #2b2b2b;
+  font-size: 0.9rem;
+}
+
+/* Dropdown container */
+.dropdown {
+  position: relative;
+  display: inline-block;
+}
+
+/* The button */
+.dropbtn {
+  background-color: transparent;
+  color: #2C2C2C;
+  font-size: 1.2rem;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+/* Dropdown content (hidden by default) */
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: #fff;
+  min-width: 180px;
+  box-shadow: 0px 8px 16px rgba(0,0,0,0.1);
+  z-index: 1;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+/* Links inside dropdown */
+.dropdown-content a {
+  color: #333;
+  padding: 12px 16px;
+  text-decoration: none;
+  display: block;
+  transition: background 0.3s ease;
+}
+
+.dropdown-content a:hover {
+  background-color: #f0f0f0;
+}
+
+/* Show the dropdown on hover */
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+
+/* Optional: add slight animation */
+.dropdown-content {
+  animation: dropdownFade 0.3s ease;
+}
+
+@keyframes dropdownFade {
+  from { opacity: 0; transform: translateY(-10px); }
+  to { opacity: 1; transform: translateY(0); }
+}

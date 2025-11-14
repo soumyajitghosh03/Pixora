@@ -1,0 +1,120 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+/* SIDEBAR */
+/* SIDEBAR DESIGN */
+.sidebar {
+    position: fixed;
+    left: 0;
+    top: 0;
+    width: 260px;
+    height: 100vh;
+    background: #000;
+    padding: 30px 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    box-shadow: 3px 0 12px rgba(0,0,0,0.4);
+    border-right: 1px solid rgba(212,175,55,0.2); /* gold tint */
+}
+
+/* Logo */
+.sidebar .logo {
+    color: #D4AF37; /* gold */
+    text-align: center;
+    font-size: 28px;
+    letter-spacing: 2px;
+    font-weight: 700;
+    text-transform: uppercase;
+    margin-bottom: 30px;
+}
+
+/* Menu */
+.sidebar-menu {
+    list-style: none;
+    padding: 0;
+}
+
+.sidebar-menu li {
+    margin: 18px 0;
+}
+
+.sidebar-menu li a {
+    text-decoration: none;
+    color: #D4AF37;
+    font-size: 18px;
+    font-weight: 500;
+    display: block;
+    padding: 10px 12px;
+    border-radius: 6px;
+    transition: 0.3s ease;
+    letter-spacing: 1px;
+}
+
+/* Hover Animation */
+.sidebar-menu li a:hover {
+    background: rgba(212,175,55,0.15); /* soft gold glow */
+    transform: translateX(6px);
+    box-shadow: 0 0 10px rgba(212,175,55,0.3);
+}
+
+/* Social Links */
+.sidebar-social {
+    display: flex;
+    justify-content: space-around;
+    padding-bottom: 10px;
+}
+
+.sidebar-social a {
+    color: #D4AF37;
+    font-size: 20px;
+    transition: 0.3s;
+}
+
+.sidebar-social a:hover {
+    color: #fff;
+    transform: scale(1.3);
+}
+
+
+/* MAIN CONTENT */
+.content {
+    margin-left: 230px; /* push content beside sidebar */
+    padding: 70px;
+    background-color: #F5EE90;
+}
+
+/* VIDEO SECTION */
+.video-box video {
+    width: 100%;
+    height: 60vh;
+    object-fit: cover;
+    border-radius: 12px;
+    display: block;
+    margin-bottom: 40px;
+}
+
+/* MINIMAL IMAGE COLLAGE */
+.grid-collage {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 15px;
+    padding-bottom: 50px;
+}
+
+.grid-collage img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+    transition: 0.3s ease;
+}
+
+.grid-collage img:hover {
+    transform: scale(1.03);
+}

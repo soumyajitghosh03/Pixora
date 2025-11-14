@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pixora/contact</title>
+        <link rel="stylesheet" href="../static/css/style.css">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Bungee+Tint&family=Dancing+Script:wght@400..700&family=Galada&family=Pacifico&family=Playwrite+AU+SA:wght@100..400&family=Playwrite+BE+VLG:wght@100..400&family=Roboto:ital,wght@0,100..900;1,100..900&family=Winky+Rough:ital,wght@0,300..900;1,300..900&display=swap" rel="stylesheet">
+        <link rel="icon" href="../static/image/logo-removebg-preview (1).png">
+        <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+    /* === Base Reset === */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background-color: #F5EE90;
+      color: #333;
+      font-family: "Poppins", sans-serif;
+      overflow-x: hidden;
+    }
+
+    /* === Navbar === */
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 50px;
+    }
+
+    nav h1 {
+      font-size: 1.8rem;
+      font-weight: 600;
+      letter-spacing: 2px;
+    }
+
+    nav ul {
+      display: flex;
+      list-style: none;
+    }
+
+    nav ul li {
+      margin-left: 25px;
+    }
+
+    nav ul li a {
+      text-decoration: none;
+      color: #333;
+      font-weight: 500;
+      transition: color 0.3s ease;
+    }
+
+    nav ul li a:hover {
+      color: #555;
+    }
+
+    /* === Contact Section === */
+    .contact-section {
+      text-align: center;
+      padding: 100px 20px;
+    }
+
+    .contact-section h2 {
+      font-size: 2.8rem;
+      letter-spacing: 1px;
+      margin-bottom: 15px;
+      position: relative;
+      display: inline-block;
+    }
+
+    .contact-section h2::after {
+      content: "";
+      display: block;
+      width: 70px;
+      height: 3px;
+      background-color: #333;
+      margin: 10px auto;
+      border-radius: 2px;
+    }
+
+    .contact-section p {
+      font-size: 1.1rem;
+      color: #444;
+      margin-bottom: 40px;
+      line-height: 1.6;
+    }
+
+    /* === Form === */
+    form {
+      max-width: 600px;
+      margin: 0 auto;
+      background: rgba(255, 255, 255, 0.6);
+      padding: 40px 30px;
+      border-radius: 20px;
+      box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+    }
+
+    .form-group {
+      margin-bottom: 20px;
+      text-align: left;
+    }
+
+    label {
+      display: block;
+      font-weight: 600;
+      margin-bottom: 6px;
+    }
+
+    input, textarea {
+      width: 100%;
+      padding: 12px 15px;
+      border: 1.5px solid #333;
+      border-radius: 10px;
+      font-size: 1rem;
+      background-color: #fffde8;
+      transition: all 0.3s ease;
+    }
+
+    input:focus, textarea:focus {
+      outline: none;
+      border-color: #222;
+      box-shadow: 0 0 5px rgba(0,0,0,0.2);
+    }
+
+    textarea {
+      resize: none;
+      height: 120px;
+    }
+
+    button {
+      width: 100%;
+      background-color: #333;
+      color: #F5EE90;
+      font-size: 1.1rem;
+      border: none;
+      padding: 12px 0;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      letter-spacing: 1px;
+    }
+
+    button:hover {
+      background-color: #111;
+      transform: scale(1.02);
+    }
+
+    /* === Footer === */
+    footer {
+      text-align: center;
+      padding: 30px 0;
+      margin-top: 80px;
+      border-top: 1px solid rgba(0,0,0,0.1);
+      color: #444;
+      font-size: 0.9rem;
+    }
+
+    /* === Responsive === */
+    @media (max-width: 600px) {
+      nav {
+        flex-direction: column;
+      }
+      nav ul {
+        margin-top: 10px;
+      }
+      form {
+        padding: 30px 20px;
+      }
+      .contact-section {
+        padding: 80px 25px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <div class="nav">
+        <div class="nav1">
+            <img src="../static/image/logo-removebg-preview (1).png" height="100%" width="60px">
+        </div>
+        <div class="nav2">
+            
+        </div>
+        <div class="nav3">
+            <a href="../index.html"><h3 class="heading" style="color: #2C2C2C;">Home</h3></a>
+            <a href="../html/gallery.html"><h3 class="heading" style="color: #2C2C2C;">Gallery</h3></a>
+            <a href="../html/about.html"><h3 class="heading" style="color: #2C2C2C;">About</h3></a>
+            <div class="dropdown">
+                <button class="dropbtn"><h2>Categories</h2></button>
+                <div class="dropdown-content">
+                    <a href="portraits.html">Portraits</a>
+                    <a href="nature.html">Nature</a>
+                    <a href="events.html">Events</a>
+                    <a href="flora.html">Flora</a>
+                    <a href="street.html">Street Photography</a>
+                </div>
+            </div>
+            <a href="../html/contact.html"><h3 class="heading" style="color: #2C2C2C;">Contact / Hire Me</h3></a>
+        </div>
+    </div>
+
+  <!-- Contact Section -->
+  <section class="contact-section">
+    <h2>Hire Me</h2>
+    <p>
+      Have a project, event, or story that deserves to be told through my lens?  
+      Let’s collaborate and make something beautiful together.
+    </p>
+
+    <form action="#" method="post">
+      <div class="form-group">
+        <label for="name">Full Name</label>
+        <input type="text" id="name" name="name" placeholder="Your name" required>
+      </div>
+
+      <div class="form-group">
+        <label for="email">Email Address</label>
+        <input type="email" id="email" name="email" placeholder="you@example.com" required>
+      </div>
+
+      <div class="form-group">
+        <label for="message">Your Message</label>
+        <textarea id="message" name="message" placeholder="Tell me about your project..."></textarea>
+      </div>
+
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    © 2025 Pixora. All Rights Reserved.
+  </footer>
+
+</body>
+</html>

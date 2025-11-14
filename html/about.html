@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pixora/about</title>
+    <link rel="stylesheet" href="../static/css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bungee+Tint&family=Dancing+Script:wght@400..700&family=Galada&family=Pacifico&family=Playwrite+AU+SA:wght@100..400&family=Playwrite+BE+VLG:wght@100..400&family=Roboto:ital,wght@0,100..900;1,100..900&family=Winky+Rough:ital,wght@0,300..900;1,300..900&display=swap" rel="stylesheet">
+    <link rel="icon" href="../static/image/logo-removebg-preview (1).png">
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <style>
+    /* === Base Reset === */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background-color: #F5EE90;
+      color: #333333;
+      font-family: "Poppins", sans-serif;
+      line-height: 1.7;
+      overflow-x: hidden;
+    }
+
+    /* === Navbar (Optional) === */
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 50px;
+    }
+
+    nav h1 {
+      font-size: 1.8rem;
+      letter-spacing: 2px;
+      font-weight: 600;
+    }
+
+    nav ul {
+      display: flex;
+      list-style: none;
+    }
+
+    nav ul li {
+      margin-left: 25px;
+    }
+
+    nav ul li a {
+      text-decoration: none;
+      color: #333;
+      font-weight: 500;
+      transition: color 0.3s ease;
+    }
+
+    nav ul li a:hover {
+      color: #555;
+    }
+
+    /* === About Section === */
+    .about-section {
+      text-align: center;
+      padding: 100px 20px;
+      max-width: 900px;
+      margin: 0 auto;
+    }
+
+    .about-section h2 {
+      font-size: 2.8rem;
+      letter-spacing: 1px;
+      margin-bottom: 25px;
+      position: relative;
+      display: inline-block;
+    }
+
+    .about-section h2::after {
+      content: "";
+      display: block;
+      width: 80px;
+      height: 3px;
+      background-color: #333333;
+      margin: 12px auto 0;
+      border-radius: 2px;
+    }
+
+    .about-section p {
+      font-size: 1.1rem;
+      margin-bottom: 25px;
+      opacity: 0;
+      transform: translateY(30px);
+      transition: all 0.9s ease;
+    }
+
+    .about-section.show p {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .signature {
+      margin-top: 40px;
+      font-style: italic;
+      font-size: 1.2rem;
+      letter-spacing: 1px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px 0;
+      font-size: 0.9rem;
+      color: #444;
+      border-top: 1px solid rgba(0,0,0,0.1);
+      margin-top: 60px;
+    }
+
+    /* === Responsive === */
+    @media (max-width: 600px) {
+      nav {
+        flex-direction: column;
+      }
+      nav ul {
+        margin-top: 10px;
+      }
+      .about-section {
+        padding: 80px 25px;
+      }
+      .about-section h2 {
+        font-size: 2.2rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <div class="nav">
+        <div class="nav1">
+            <img src="../static/image/logo-removebg-preview (1).png" height="100%" width="60px">
+        </div>
+        <div class="nav2">
+            
+        </div>
+        <div class="nav3">
+            <a href="../index.html"><h3 class="heading" style="color: #2C2C2C;">Home</h3></a>
+            <a href="../html/gallery.html"><h3 class="heading" style="color: #2C2C2C;">Gallery</h3></a>
+            <a href="../html/about.html"><h3 class="heading" style="color: #2C2C2C;">About</h3></a>
+            <a href="../html/Categories.html"><h3 class="heading" style="color: #2C2C2C;">Categories</h3></a>
+            <a href="../html/contact.html"><h3 class="heading" style="color: #2C2C2C;">Contact / Hire Me</h3></a>
+        </div>
+    </div>
+
+  <!-- About Section -->
+  <section class="about-section" id="about">
+    <h2>About Pixora</h2>
+    <p>
+      Pixora is more than just a name — it’s a reflection of my journey through frames, light, and silence. 
+      Every photograph I capture is a window into a fleeting moment, a whisper of emotion, 
+      and a glimpse into how I see the world around me.
+    </p>
+    <p>
+      I believe in the art of observation — finding poetry in the mundane and magic in the ordinary. 
+      Whether it’s the warm glow of a sunset or the unnoticed details of a busy street, 
+      my goal is to preserve the beauty that often goes unseen.
+    </p>
+    <p>
+      Through Pixora, I invite you to pause, feel, and see — because sometimes, 
+      a single frame can tell a story words never could.
+    </p>
+
+    <div class="signature">— Captured by Soumyajit</div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    © 2025 Pixora. All Rights Reserved.
+  </footer>
+
+  <!-- Animation Script -->
+  <script>
+    window.addEventListener('scroll', function() {
+      const aboutSection = document.querySelector('.about-section');
+      const position = aboutSection.getBoundingClientRect().top;
+      const windowHeight = window.innerHeight;
+
+      if (position < windowHeight - 100) {
+        aboutSection.classList.add('show');
+      }
+    });
+  </script>
+
+</body>
+</html>
